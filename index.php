@@ -1,4 +1,5 @@
 <?php
+//Esta es una prueba para probar git en la nueva computadora, espero que funcione correctamente.
 
 require_once "conection.php";
 
